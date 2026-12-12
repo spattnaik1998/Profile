@@ -661,5 +661,27 @@
       "Azeem Azhar"
     ],
     "matchScore": 171
+  },
+  {
+    "title": "The Sirens’ Call",
+    "author": "Chris Hayes",
+    "cover": "/covers/061.jpg",
+    "source": "Apple Books",
+    "matchedTitle": "The Sirens' Call",
+    "matchedAuthors": [
+      "Chris Hayes"
+    ],
+    "matchScore": 171
+  },
+  {
+    "title": "The Bitter Struggle",
+    "author": "Ben Buchanan & Tantum Collins",
+    "cover": "/covers/062.jpg",
+    "source": "Apple Books",
+    "matchedTitle": "The Bitter Struggle",
+    "matchedAuthors": [
+      "Ben Buchanan & Tantum Collins"
+    ],
+    "matchScore": 187
   }
 ]
